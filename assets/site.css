@@ -202,7 +202,7 @@ input[type="date"].form-control { color-scheme: dark; }
 .trust-strip .container { display: grid; grid-template-columns: repeat(4, 1fr); }
 .trust-item { padding: 28px 18px; text-align: center; border-right: 1px solid rgba(255, 255, 255, 0.05); }
 .trust-item:last-child { border-right: none; }
-.trust-item strong { display: block; font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 1.9rem; color: var(--accent-gold); line-height: 1.1; }
+.trust-item strong { display: block; font-family: 'Lora', Georgia, serif; font-size: 1.9rem; color: var(--accent-gold); line-height: 1.1; }
 .trust-item span { color: var(--text-muted); font-size: 0.88rem; }
 
 /* Conditions chips */
@@ -220,7 +220,7 @@ input[type="date"].form-control { color-scheme: dark; }
 /* Steps */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
 .step { position: relative; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 28px 24px; }
-.step-num { font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 2.4rem; color: var(--accent-gold); opacity: 0.85; line-height: 1; display: block; margin-bottom: 14px; }
+.step-num { font-family: 'Lora', Georgia, serif; font-size: 2.4rem; color: var(--accent-gold); opacity: 0.85; line-height: 1; display: block; margin-bottom: 14px; }
 .step h3 { font-size: 1.2rem; margin-bottom: 8px; }
 .step p { color: var(--text-muted); font-size: 0.92rem; }
 
@@ -230,7 +230,7 @@ input[type="date"].form-control { color-scheme: dark; }
     aspect-ratio: 4 / 5; border-radius: var(--radius-lg); overflow: hidden;
     background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.22), rgba(19, 27, 46, 1) 70%);
     border: 1px solid var(--border-glow); display: flex; align-items: center; justify-content: center;
-    color: var(--accent-gold); font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 4rem;
+    color: var(--accent-gold); font-family: 'Lora', Georgia, serif; font-size: 4rem;
 }
 .specialist-photo img { width: 100%; height: 100%; object-fit: cover; }
 .specialist h3 { font-size: 2rem; margin-bottom: 4px; }
@@ -247,7 +247,7 @@ input[type="date"].form-control { color-scheme: dark; }
 .price-card.featured { border-color: var(--accent-gold); box-shadow: 0 0 0 1px var(--accent-gold), 0 18px 40px rgba(212, 175, 55, 0.12); }
 .price-card h3 { font-size: 1.25rem; margin-bottom: 6px; }
 .price-card .meta { color: var(--text-muted); font-size: 0.88rem; margin-bottom: 18px; }
-.price-card .price { font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 2.6rem; color: var(--text-main); line-height: 1; margin-bottom: 18px; }
+.price-card .price { font-family: 'Lora', Georgia, serif; font-size: 2.6rem; color: var(--text-main); line-height: 1; margin-bottom: 18px; }
 .price-card .price small { font-family: 'Inter', sans-serif; font-size: 0.9rem; color: var(--text-muted); }
 .price-card ul { list-style: none; color: var(--text-muted); font-size: 0.9rem; display: grid; gap: 8px; margin-bottom: 24px; flex: 1; }
 .price-card li i { color: var(--accent-gold); margin-right: 8px; }

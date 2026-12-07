@@ -55,7 +55,7 @@
 }
 .stat-card:hover { transform: translateX(6px); border-color: rgba(212, 175, 55, 0.35); box-shadow: var(--shadow-lg); }
 .stat-card strong {
-    grid-row: span 2; font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-size: 2.8rem; line-height: 1;
+    grid-row: span 2; font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 2.8rem; line-height: 1;
     background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .stat-card span { color: var(--text-main); font-size: 0.98rem; line-height: 1.45; }
@@ -72,7 +72,7 @@
 .voucher-copy > p { color: var(--text-muted); margin-bottom: 24px; }
 .voucher-list { list-style: none; margin-bottom: 28px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
 .voucher-list li { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
-.voucher-list b { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 500; color: var(--accent-gold); font-size: 1.15rem; white-space: nowrap; }
+.voucher-list b { font-family: 'Lora', Georgia, serif; font-weight: 500; color: var(--accent-gold); font-size: 1.15rem; white-space: nowrap; }
 .voucher-card {
     position: relative; aspect-ratio: 1.6 / 1; border-radius: 22px; padding: 28px;
     display: flex; flex-direction: column; justify-content: space-between;
@@ -96,7 +96,7 @@
 .vc-top { display: flex; align-items: center; justify-content: space-between; }
 .vc-top span { font-family: 'Poppins', sans-serif; font-weight: 600; letter-spacing: 0.28em; font-size: 0.72rem; color: var(--accent-gold); }
 .vc-mid small { display: block; color: var(--text-muted); font-size: 0.85rem; letter-spacing: 0.06em; }
-.vc-mid strong { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-style: italic; font-size: 3rem; line-height: 1.05; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vc-mid strong { font-family: 'Lora', Georgia, serif; font-weight: 400; font-style: italic; font-size: 3rem; line-height: 1.05; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .vc-bot { display: flex; justify-content: space-between; font-family: 'Poppins', sans-serif; font-size: 0.68rem; letter-spacing: 0.2em; color: var(--text-muted); }
 
 /* ---------- Consent banner ---------- */
@@ -156,7 +156,7 @@
 .offer-card.featured { background: radial-gradient(120% 70% at 50% 0%, rgba(212, 175, 55, 0.18), transparent 60%), linear-gradient(180deg, #1a2440, #121a2e); border-color: rgba(212, 175, 55, 0.55); }
 .offer-tag { align-self: flex-start; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); padding: 5px 10px; border-radius: 999px; background: rgba(212, 175, 55, 0.1); border: 1px solid rgba(212, 175, 55, 0.25); }
 .offer-price { margin-top: 8px; }
-.offer-price b { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-size: 2.6rem; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.offer-price b { font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 2.6rem; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .offer-price s { font-size: 1.1rem; margin-left: 6px; }
 .offer-card h3 { font-size: 1.2rem; font-weight: 500; }
 .offer-card p { color: var(--text-muted); font-size: 0.9rem; flex: 1; margin-bottom: 10px; }
@@ -198,7 +198,7 @@
     border: 1.5px solid rgba(255, 255, 255, 0.3); transition: all 0.25s;
 }
 .svc-opt.selected .svc-opt-t::before { border-color: var(--accent-gold); background: radial-gradient(circle, var(--accent-gold) 45%, transparent 50%); }
-.svc-opt-p { font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 1.2rem; color: var(--accent-gold-light); white-space: nowrap; }
+.svc-opt-p { font-family: 'Lora', Georgia, serif; font-size: 1.2rem; color: var(--accent-gold-light); white-space: nowrap; }
 .svc-opt-p s { font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #7b879b; margin-right: 4px; }
 .svc-modal { max-height: calc(100vh - 40px); overflow-y: auto; }
 
@@ -568,5 +568,5 @@ main.container { padding-top: 56px; padding-bottom: 64px; }
 .story h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 450; }
 .help-card { background: linear-gradient(180deg, rgba(28, 39, 66, 0.55), rgba(19, 27, 46, 0.75)); border: 1px solid var(--glass-border); border-radius: var(--radius-lg); }
 .help-card:hover { border-color: rgba(212, 175, 55, 0.3); box-shadow: var(--shadow-lg); }
-.quote-card blockquote { font-family: 'Fraunces', 'Lora', Georgia, serif; }
+.quote-card blockquote { font-family: 'Lora', Georgia, serif; }
 @media (max-width: 560px) { .research-grid { grid-template-columns: 1fr; } }
