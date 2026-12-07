@@ -714,21 +714,29 @@
     </div>
 
     <main class="container">
-        <div class="specialist-card card spec-clickable" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="specialistModal" onclick="openSpecialist()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSpecialist();}">
-            <div style="text-align: center;">
-                <div style="width: 100px; height: 100px; border-radius: 50%; background: var(--border-glow); margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--accent-gold);">
-                    <i class="fa-solid fa-user-doctor"></i>
+        <div class="specialist">
+            <!-- PAKEISKITE: įdėkite tikrą nuotrauką, pvz. <img src="assets/titas.jpg" alt="Kineziterapeutas Titas Navickas"> -->
+            <div class="specialist-photo" aria-hidden="true">T.N.</div>
+            <div>
+                <h2 class="spec-name-h">Titas Navickas</h2>
+                <span class="role">Kineziterapeutas</span><br>
+                <span class="badge"><i class="fa-solid fa-id-card"></i> Kineziterapeuto licencijos Nr. ASL-13394</span>
+                <p>Dirba su traumų reabilitacija ir raumenų bei skeleto sistemos problemomis. Kiekvieną planą kuria pagal žmogaus kūną, tikslus ir tempą.</p>
+                <p><strong style="color: var(--text-main);">Specializacija:</strong> traumų reabilitacija, raumenų ir skeleto sistemos kineziterapija, manualinė terapija, masažo terapija</p>
+                <div class="tag-list">
+                    <span>Traumų reabilitacija</span><span>Raumenų ir skeleto sistema</span><span>Manualinė terapija</span><span>Masažo terapija</span>
                 </div>
-                <h3>Titas Navickas</h3>
-                <p style="color: var(--accent-gold); font-size: 0.88rem; font-weight: 600; text-transform: uppercase; margin-bottom: 10px;">Kineziterapeutas</p>
-                <p style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 16px; padding: 5px 14px; border: 1px solid var(--border-glow); border-radius: 999px; background: rgba(212, 175, 55, 0.06); color: var(--text-main); font-size: 0.85rem;"><i class="fa-solid fa-id-card" style="color: var(--accent-gold);" aria-hidden="true"></i> Kineziterapeuto licencijos Nr. ASL-13394</p>
-                <p style="margin-bottom: 10px;"><strong style="color: var(--text-main);">Specializacija:</strong> traumų reabilitacija, raumenų ir skeleto sistemos kineziterapija, manualinė terapija, masažo terapija</p>
+                <div class="spec-facts">
+                    <div><i class="fa-solid fa-graduation-cap"></i><span><b>Vilniaus universitetas</b>Kineziterapijos bakalauras, reabilitacijos magistrantūra</span></div>
+                    <div><i class="fa-solid fa-briefcase-medical"></i><span><b>Patirtis nuo 2015 m.</b>Santaros klinikos, poliklinikos, Sidnėjus</span></div>
+                    <div><i class="fa-solid fa-language"></i><span><b>Kalbos</b>Lietuvių, anglų, rusų</span></div>
+                </div>
+                <div class="hero-actions">
+                    <button type="button" class="btn-outline" onclick="openSpecialist()"><i class="fa-solid fa-user" aria-hidden="true"></i> Plačiau apie specialistą</button>
+                    <button type="button" class="btn-gold" data-open-booking><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Registruotis</button>
+                </div>
+                <span class="spec-hint" style="text-align:left;">Paspauskite „Plačiau apie specialistą“, kad pamatytumėte visą patirtį ir išsilavinimą</span>
             </div>
-            <div class="spec-actions">
-                <button class="btn-gold" onclick="event.stopPropagation(); openSpecialist();" style="justify-content: center;"><i class="fa-solid fa-user" aria-hidden="true"></i> Plačiau apie specialistą</button>
-                <button class="btn-outline" onclick="event.stopPropagation(); openModal();" style="justify-content: center;"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Registruotis</button>
-            </div>
-            <span class="spec-hint">Paspauskite, kad pamatytumėte patirtį ir išsilavinimą</span>
         </div>
             <section class="cta-band" style="padding:70px 0 10px;">
             <div class="cta-box">
@@ -773,7 +781,7 @@
                         <li><a href="specialistai.html">Specialistai</a></li>
                         <li><a href="kainos.html">Kainos</a></li>
                         <li><a href="kontaktai.html">Kontaktai</a></li>
-                        <li><a href="index.html#dovanu-kuponai">Dovanų kuponai</a></li>
+                        <li><a href="kainos.html#dovanu-kuponai">Dovanų kuponai</a></li>
                         <li><a href="privatumas.html">Privatumo politika</a></li>
                     </ul>
                 </div>
@@ -960,8 +968,8 @@
                         <option>Kineziterapinis ištyrimas</option>
                         <option>Kineziterapija</option>
                         <option>Manualinė terapija</option>
-                        <option>Masažas</option>
-                        <option>Relaksacinis masažas (2 val.)</option>
+                        <option>Gydomasis masažas</option>
+                        <option>Relaksacinis masažas</option>
                         <option>Sportinis masažas</option>
                         <option>Grįžimas į sportą</option>
                         <option>Fizioterapija</option>

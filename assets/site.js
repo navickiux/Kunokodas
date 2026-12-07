@@ -28,7 +28,7 @@ const KK_CONFIG = {
         id: 'kaledos-2026-b',
         text: '🎁 Dovanų kuponai šventėms · Naujiems pacientams pirmas ištyrimas tik 49 €',
         linkText: 'Užsakyti kuponą →',
-        link: 'index.html#dovanu-kuponai'
+        link: 'kainos.html#dovanu-kuponai'
     }
 };
 
@@ -90,7 +90,7 @@ const KK_CONFIG = {
     const modal = document.getElementById('bookingModal');
     let lastFocus = null;
 
-    window.openModal = function (service) {
+    window.openModal = function (service, detail) {
         if (!modal) { location.href = 'kontaktai.html'; return; }
         lastFocus = document.activeElement;
         modal.classList.add('active');
@@ -98,6 +98,24 @@ const KK_CONFIG = {
         if (typeof service === 'string') {
             const sel = modal.querySelector('select');
             if (sel) [...sel.options].forEach(o => { if (o.text.indexOf(service) === 0) sel.value = o.value; });
+        }
+        /* Chosen duration / price (from the services page) */
+        const form = modal.querySelector('form');
+        let chosen = modal.querySelector('.booking-choice');
+        if (typeof detail === 'string' && detail && form) {
+            if (!chosen) {
+                chosen = document.createElement('div');
+                chosen.className = 'booking-choice';
+                chosen.innerHTML = '<i class="fa-solid fa-circle-check"></i><div><small>Pasirinkta</small><b></b></div>' +
+                    '<input type="hidden" name="pasirinkta_trukme_ir_kaina">';
+                form.insertBefore(chosen, form.firstChild);
+            }
+            chosen.querySelector('b').textContent = service + ' · ' + detail;
+            chosen.querySelector('input').value = detail;
+            chosen.hidden = false;
+        } else if (chosen) {
+            chosen.hidden = true;
+            chosen.querySelector('input').value = '';
         }
         const first = modal.querySelector('input, select, textarea');
         if (first) setTimeout(() => first.focus(), 50);

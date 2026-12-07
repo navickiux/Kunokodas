@@ -173,3 +173,62 @@
     .offer-pill { border-radius: 16px; font-size: 0.82rem; gap: 6px 8px; padding: 6px 12px 6px 6px; }
     .offer-pill span { font-size: 0.64rem; padding: 4px 8px; }
 }
+
+/* ---------- Services page: price & duration picker ---------- */
+.svc-from {
+    display: inline-block; margin: -2px 0 12px; padding: 3px 10px; border-radius: 999px;
+    font-size: 0.8rem; font-weight: 600; color: var(--accent-gold-light);
+    background: rgba(212, 175, 55, 0.08); border: 1px solid rgba(212, 175, 55, 0.25);
+}
+.svc-options-wrap { margin: 0 0 22px; }
+.svc-options-label { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 10px; }
+.svc-options { display: grid; gap: 8px; }
+.svc-opt {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px; width: 100%;
+    padding: 13px 16px; border-radius: 12px; cursor: pointer; text-align: left;
+    font: inherit; color: var(--text-main);
+    background: rgba(7, 10, 18, 0.55); border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: border-color 0.25s, background 0.25s, box-shadow 0.25s;
+}
+.svc-opt:hover { border-color: rgba(212, 175, 55, 0.4); }
+.svc-opt.selected { border-color: var(--accent-gold); background: rgba(212, 175, 55, 0.1); box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12); }
+.svc-opt-t { display: flex; align-items: center; gap: 10px; font-size: 0.95rem; }
+.svc-opt-t::before {
+    content: ''; width: 16px; height: 16px; flex-shrink: 0; border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.3); transition: all 0.25s;
+}
+.svc-opt.selected .svc-opt-t::before { border-color: var(--accent-gold); background: radial-gradient(circle, var(--accent-gold) 45%, transparent 50%); }
+.svc-opt-p { font-family: 'Fraunces', 'Lora', Georgia, serif; font-size: 1.2rem; color: var(--accent-gold-light); white-space: nowrap; }
+.svc-opt-p s { font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #7b879b; margin-right: 4px; }
+.svc-modal { max-height: calc(100vh - 40px); overflow-y: auto; }
+
+/* Booking form: chosen option */
+.booking-choice {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 18px; padding: 12px 14px;
+    border-radius: 12px; background: rgba(212, 175, 55, 0.1); border: 1px solid rgba(212, 175, 55, 0.45);
+}
+.booking-choice[hidden] { display: none; }
+.booking-choice i { color: var(--accent-gold); font-size: 1.1rem; }
+.booking-choice small { display: block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+.booking-choice b { color: var(--text-main); font-weight: 600; font-size: 0.95rem; }
+
+/* Space between page header and content on inner pages */
+main.container { padding-top: 56px; padding-bottom: 64px; }
+@media (max-width: 760px) { main.container { padding-top: 36px; padding-bottom: 44px; } }
+
+/* ---------- Specialist page profile ---------- */
+.specialist .spec-name-h { font-size: 2.2rem; font-weight: 500; margin-bottom: 4px; }
+.specialist p + p { margin-top: -10px; }
+.spec-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 26px; }
+.spec-facts > div { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 14px; background: rgba(7, 10, 18, 0.45); border: 1px solid rgba(255, 255, 255, 0.06); }
+.spec-facts i { color: var(--accent-gold); margin-top: 3px; width: 18px; text-align: center; }
+.spec-facts b { display: block; color: var(--text-main); font-size: 0.92rem; font-weight: 600; }
+.spec-facts span { color: var(--text-muted); font-size: 0.82rem; line-height: 1.45; }
+@media (max-width: 1024px) { .spec-facts { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .specialist .spec-name-h { font-size: 1.8rem; } .spec-facts > div { text-align: left; } .specialist .spec-hint { text-align: center !important; } }
+.specialist-photo { width: 100%; }
+@media (max-width: 760px) { .specialist-photo { max-width: 240px; font-size: 3.4rem; } }
+
+/* Prices page sections */
+.kainos-top { margin-bottom: 80px; }
+.offers-block .section-head, #dovanu-kuponai { scroll-margin-top: 110px; }
