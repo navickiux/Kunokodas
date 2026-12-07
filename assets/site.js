@@ -211,7 +211,7 @@ const KK_CONFIG = {
                 .map(([k, v]) => k.replace(/_/g, ' ') + ': ' + v).join('\n');
             window.location.href = 'mailto:' + KK_CONFIG.email +
                 '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-            show('ok', 'Atidaroma el. pašto programa – išsiųskite paruoštą laišką. Arba skambinkite ' + KK_CONFIG.phonePretty + '.');
+            show('ok', 'Atidaroma el. pašto programa – išsiųskite paruoštą laišką arba skambinkite ' + KK_CONFIG.phonePretty + '.');
             return;
         }
 
@@ -221,14 +221,14 @@ const KK_CONFIG = {
             const res = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-                body: JSON.stringify(Object.assign({ access_key: KK_CONFIG.web3formsKey, subject: subject, from_name: 'Kūno kodas svetainė' }, data))
+                body: JSON.stringify(Object.assign({ access_key: KK_CONFIG.web3formsKey, subject: subject, from_name: 'Svetainė „Kūno kodas“' }, data))
             });
             const json = await res.json();
             if (!json.success) throw new Error(json.message || 'error');
             form.reset();
-            show('ok', isCallback ? 'Ačiū! Paskambinsime per 1 darbo dieną.' : (isBooking
-                ? 'Ačiū! Registracija gauta – susisieksime per 1 darbo dieną ir patvirtinsime laiką.'
-                : 'Ačiū! Žinutė gauta – atsakysime per 1 darbo dieną.'));
+            show('ok', isCallback ? 'Ačiū! Paskambinsime per vieną darbo dieną.' : (isBooking
+                ? 'Ačiū! Registracija gauta – susisieksime per vieną darbo dieną ir patvirtinsime laiką.'
+                : 'Ačiū! Žinutė gauta – atsakysime per vieną darbo dieną.'));
             if (window.kkTrack) window.kkTrack(isCallback ? 'callback_lead' : 'form_success');
         } catch (err) {
             show('err', 'Nepavyko išsiųsti. Paskambinkite mums: ' + KK_CONFIG.phonePretty);
@@ -429,7 +429,7 @@ const KK_CONFIG = {
         '<p class="sub">Trumpai papasakokite, kas skauda – patarsime, ar kineziterapija jums tinka ir nuo ko pradėti. Jokių įsipareigojimų.</p>' +
         '<form><div class="form-group"><label for="cb-name">Vardas</label><input id="cb-name" name="vardas" class="form-control" required autocomplete="name" placeholder="Jūsų vardas"></div>' +
         '<div class="form-group"><label for="cb-tel">Telefonas</label><input id="cb-tel" name="telefonas" type="tel" class="form-control" required autocomplete="tel" placeholder="+370 600 00000"></div>' +
-        '<div class="form-group"><label for="cb-msg">Kas jus vargina? <span style="opacity:.6">(nebūtina)</span></label><input id="cb-msg" name="nusiskundimas" class="form-control" placeholder="Pvz. skauda apatinę nugaros dalį"></div>' +
+        '<div class="form-group"><label for="cb-msg">Kas jus vargina? <span style="opacity:.6">(nebūtina)</span></label><input id="cb-msg" name="nusiskundimas" class="form-control" placeholder="Pvz., skauda apatinę nugaros dalį"></div>' +
         '<label class="form-consent"><input type="checkbox" name="sutikimas" required> <span>Sutinku, kad duomenys būtų naudojami tik susisiekti. <a href="privatumas.html" style="color:var(--accent-gold)">Privatumo politika</a></span></label>' +
         '<button type="submit" class="btn-gold" style="width:100%;justify-content:center;margin-top:8px;"><i class="fa-solid fa-phone"></i> Užsakyti nemokamą skambutį</button>' +
         '<div class="form-status" role="status" aria-live="polite"></div>' +
@@ -441,7 +441,7 @@ const KK_CONFIG = {
 
     function openCb(exit) {
         cbTitle.textContent = exit ? 'Prieš išeinant – nemokama konsultacija' : defTitle;
-        cbSub.textContent = exit ? 'Palikite numerį ir per 1 darbo dieną paskambinsime: patarsime, nuo ko pradėti, ir atsakysime į klausimus. Nemokamai.' : defSub;
+        cbSub.textContent = exit ? 'Palikite numerį – per vieną darbo dieną nemokamai paskambinsime, patarsime, nuo ko pradėti, ir atsakysime į jūsų klausimus.' : defSub;
         cb.classList.add('active');
         document.body.classList.add('modal-open');
         setTimeout(() => cb.querySelector('input').focus(), 50);
