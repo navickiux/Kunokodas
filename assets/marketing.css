@@ -1,0 +1,175 @@
+/* =========================================================
+   Kūno kodas — MARKETING LAYER
+   Announcement bar, trust micro-copy, science proof,
+   gift vouchers, consent banner, investor page.
+   ========================================================= */
+
+/* ---------- Announcement bar ---------- */
+.announce {
+    position: relative;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 48px;
+    background: linear-gradient(90deg, #a7801c, #d4af37 30%, #f6dc8c 50%, #d4af37 70%, #a7801c);
+    background-size: 200% 100%;
+    animation: announceShine 8s linear infinite;
+    color: #120e02;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-align: center;
+}
+.announce a { text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.announce .x {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    width: 30px; height: 30px; border: 0; border-radius: 50%;
+    background: rgba(0, 0, 0, 0.12); color: #120e02; cursor: pointer; font-size: 1rem; line-height: 1;
+}
+.announce .x:hover { background: rgba(0, 0, 0, 0.22); }
+@keyframes announceShine { to { background-position: -200% 0; } }
+@media (max-width: 760px) { .announce { font-size: 0.8rem; padding: 9px 44px 9px 14px; justify-content: flex-start; text-align: left; } }
+
+/* ---------- Hero micro-trust ---------- */
+.micro-trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; font-size: 0.9rem; color: var(--text-main); }
+.micro-trust li { display: inline-flex; align-items: center; gap: 8px; }
+.micro-trust i {
+    width: 18px; height: 18px; border-radius: 50%; font-size: 0.6rem;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(52, 211, 153, 0.15); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.35);
+}
+.home-hero .hero-meta { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+
+/* ---------- Science proof ---------- */
+.science-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center; }
+.science h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 450; line-height: 1.15; margin: 6px 0 18px; }
+.lead-sm { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 28px; max-width: 460px; }
+.science-stats { display: grid; gap: 16px; }
+.stat-card {
+    display: grid; grid-template-columns: 150px 1fr; grid-template-rows: auto auto; column-gap: 22px; align-items: center;
+    padding: 24px 26px; border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, rgba(28, 39, 66, 0.55), rgba(19, 27, 46, 0.75));
+    border: 1px solid var(--glass-border);
+    transition: transform 0.5s var(--ease-out), border-color 0.4s, box-shadow 0.5s;
+}
+.stat-card:hover { transform: translateX(6px); border-color: rgba(212, 175, 55, 0.35); box-shadow: var(--shadow-lg); }
+.stat-card strong {
+    grid-row: span 2; font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-size: 2.8rem; line-height: 1;
+    background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.stat-card span { color: var(--text-main); font-size: 0.98rem; line-height: 1.45; }
+.stat-card small { color: var(--text-muted); font-size: 0.78rem; letter-spacing: 0.04em; margin-top: 6px; }
+
+/* ---------- Gift vouchers ---------- */
+.voucher-wrap {
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center;
+    padding: 56px; border-radius: 28px;
+    background: radial-gradient(80% 100% at 100% 50%, rgba(212, 175, 55, 0.14), transparent 60%), linear-gradient(160deg, #141c31, #0d1322);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+}
+.voucher-copy h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 450; line-height: 1.15; margin: 6px 0 16px; }
+.voucher-copy > p { color: var(--text-muted); margin-bottom: 24px; }
+.voucher-list { list-style: none; margin-bottom: 28px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.voucher-list li { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.voucher-list b { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 500; color: var(--accent-gold); font-size: 1.15rem; white-space: nowrap; }
+.voucher-card {
+    position: relative; aspect-ratio: 1.6 / 1; border-radius: 22px; padding: 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    background:
+        radial-gradient(120% 120% at 0% 0%, rgba(255, 255, 255, 0.18), transparent 40%),
+        repeating-linear-gradient(115deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 14px),
+        linear-gradient(135deg, #1d2846, #0b0f19 70%);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    box-shadow: 0 40px 80px -30px rgba(212, 175, 55, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    transform: rotate(-6deg);
+    transition: transform 0.8s var(--ease-out);
+    overflow: hidden;
+}
+.voucher-card::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(115deg, transparent 35%, rgba(246, 220, 140, 0.22) 50%, transparent 65%);
+    transform: translateX(-100%); animation: cardShine 5s var(--ease-out) infinite;
+}
+@keyframes cardShine { 0%, 55% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+.voucher-wrap:hover .voucher-card { transform: rotate(-2deg) scale(1.03); }
+.vc-top { display: flex; align-items: center; justify-content: space-between; }
+.vc-top span { font-family: 'Poppins', sans-serif; font-weight: 600; letter-spacing: 0.28em; font-size: 0.72rem; color: var(--accent-gold); }
+.vc-mid small { display: block; color: var(--text-muted); font-size: 0.85rem; letter-spacing: 0.06em; }
+.vc-mid strong { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-style: italic; font-size: 3rem; line-height: 1.05; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vc-bot { display: flex; justify-content: space-between; font-family: 'Poppins', sans-serif; font-size: 0.68rem; letter-spacing: 0.2em; color: var(--text-muted); }
+
+/* ---------- Consent banner ---------- */
+.consent {
+    position: fixed; left: 20px; bottom: 20px; z-index: 2600; max-width: 420px;
+    padding: 20px; border-radius: 18px;
+    background: rgba(15, 22, 38, 0.96); border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: var(--shadow-lg); backdrop-filter: blur(12px);
+    font-size: 0.88rem; color: var(--text-muted);
+}
+.consent p { margin-bottom: 14px; }
+.consent .row { display: flex; gap: 10px; }
+.consent .row button { flex: 1; justify-content: center; padding: 10px 14px; font-size: 0.85rem; }
+@media (max-width: 760px) { .consent { left: 10px; right: 10px; bottom: 86px; max-width: none; } }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .science-grid, .voucher-wrap { grid-template-columns: 1fr; gap: 36px; }
+    .voucher-wrap { padding: 40px 32px; }
+    .voucher-card { max-width: 420px; margin: 0 auto; width: 100%; }
+}
+@media (max-width: 760px) {
+    .stat-card { grid-template-columns: 1fr; row-gap: 6px; padding: 20px; }
+    .stat-card strong { grid-row: auto; font-size: 2.3rem; }
+    .voucher-wrap { padding: 28px 20px; border-radius: 22px; }
+    .vc-mid strong { font-size: 2.3rem; }
+    .voucher-card { padding: 20px; transform: rotate(-3deg); }
+}
+
+
+/* ---------- Hero offer pill ---------- */
+.offer-pill {
+    display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    padding: 6px 14px 6px 6px; margin-bottom: 22px; border-radius: 999px;
+    background: rgba(212, 175, 55, 0.08); border: 1px solid rgba(212, 175, 55, 0.35);
+    font-size: 0.9rem; color: var(--text-main);
+    transition: background 0.3s, border-color 0.3s;
+}
+.offer-pill:hover { background: rgba(212, 175, 55, 0.16); border-color: var(--accent-gold); }
+.offer-pill span { background: var(--gold-grad); color: #120e02; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; }
+.offer-pill b { color: var(--accent-gold-light); }
+.offer-pill s, .old-price, .offer-price s, .price small s { color: #7b879b; font-weight: 400; text-decoration-thickness: 1.5px; }
+.offer-pill i { font-size: 0.75rem; color: var(--accent-gold); }
+.old-price { margin-right: 6px; font-size: 0.9em; }
+.row-badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; background: var(--gold-grad); color: #120e02; vertical-align: middle; }
+
+/* ---------- Offer cards ---------- */
+.offers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.offer-card {
+    position: relative; display: flex; flex-direction: column; gap: 8px;
+    padding: 28px 24px; border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, rgba(28, 39, 66, 0.55), rgba(19, 27, 46, 0.75));
+    border: 1px solid var(--glass-border);
+    transition: transform 0.5s var(--ease-out), border-color 0.4s, box-shadow 0.5s;
+}
+.offer-card:hover { transform: translateY(-4px); border-color: rgba(212, 175, 55, 0.3); box-shadow: var(--shadow-lg); }
+.offer-card.featured { background: radial-gradient(120% 70% at 50% 0%, rgba(212, 175, 55, 0.18), transparent 60%), linear-gradient(180deg, #1a2440, #121a2e); border-color: rgba(212, 175, 55, 0.55); }
+.offer-tag { align-self: flex-start; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-gold); padding: 5px 10px; border-radius: 999px; background: rgba(212, 175, 55, 0.1); border: 1px solid rgba(212, 175, 55, 0.25); }
+.offer-price { margin-top: 8px; }
+.offer-price b { font-family: 'Fraunces', 'Lora', Georgia, serif; font-weight: 400; font-size: 2.6rem; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.offer-price s { font-size: 1.1rem; margin-left: 6px; }
+.offer-card h3 { font-size: 1.2rem; font-weight: 500; }
+.offer-card p { color: var(--text-muted); font-size: 0.9rem; flex: 1; margin-bottom: 10px; }
+.offer-card .btn-gold, .offer-card .btn-outline { justify-content: center; }
+@media (max-width: 1024px) { .offers { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .offers { grid-template-columns: 1fr; } }
+
+/* ---------- Callback / exit-intent modal ---------- */
+.cb-modal .modal { max-width: 460px; text-align: left; }
+.cb-modal .cb-badge { display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6ee7b7; margin-bottom: 10px; }
+.cb-modal h2 { font-size: 1.8rem; margin-bottom: 8px; color: var(--text-main) !important; }
+.cb-modal p.sub { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
+@media (max-width: 560px) {
+    .offer-pill { border-radius: 16px; font-size: 0.82rem; gap: 6px 8px; padding: 6px 12px 6px 6px; }
+    .offer-pill span { font-size: 0.64rem; padding: 4px 8px; }
+}
